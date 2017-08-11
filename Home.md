@@ -4,6 +4,8 @@
 
 This is a plugin that provides default Facebook Pixel functionality for Craft Commerce (CraftCMS).
 
+If you're wondering how to setup a Facebook Pixel follow this [guide](https://developers.facebook.com/docs/facebook-pixel/using-the-pixel).
+
 We want fbpixel to be as hands off for it's user's as it can be. That being said, there is a bit of setup needed to make sure it works best for everyone.
 
 ## Quickstart and Tips
