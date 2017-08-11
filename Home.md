@@ -8,8 +8,8 @@ We want fbpixel to be as hands off for it's user's as it can be. That being said
 
 Here is the list of events that are currently supported:
 
-* ViewContent
-* AddToCart
-* InitiateCheckout
-* Purchase
-* AddPaymentInfo
+* (ViewContent)[https://github.com/Moment-Inc/craft-fbpixel/wiki/01.-ViewContent]
+* (AddToCart)[https://github.com/Moment-Inc/craft-fbpixel/wiki/02.-AddToCart]
+* (InitiateCheckout)[https://github.com/Moment-Inc/craft-fbpixel/wiki/03.-InitiateCheckout]
+* (AddPaymentInfo)[https://github.com/Moment-Inc/craft-fbpixel/wiki/04.-AddPaymentInfo]
+* (Purchase)[https://github.com/Moment-Inc/craft-fbpixel/wiki/05.-Purchase]
