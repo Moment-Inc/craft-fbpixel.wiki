@@ -16,7 +16,7 @@ We use [this tool](https://developers.facebook.com/docs/facebook-pixel/pixel-hel
 
 If everything is working correctly, you'll see a couple events pop up on every page. Here's a screenshot of what a working facebook pixel looks like:
 
-![fbpixel success](https://raw.githubusercontent.com/moment-inc/craft-fbpixel/master/resources/screenshots/fbpixel-success.png)
+![fbpixel success](https://raw.githubusercontent.com/Moment-Inc/craft-fbpixel/master/resources/wiki/screenshots/fbpixel-success.png)
 
 ## Events
 
